@@ -28,7 +28,7 @@ pillow==13.0.0
     # via pansi
 py2neo==2021.2.4
     # via -r requirements.in
-pygments==2.19.1
+pygments==2.20.0
     # via py2neo
 pytz==2025.1
     # via interchange
